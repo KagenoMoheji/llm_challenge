@@ -1,7 +1,7 @@
 creator: KagenoMoheji
 createDate: 2026-11-29
 updateDate: !!timestamp 2026-11-29
-title: testindmap：先行ステータス依存付きマインドマップ風に描けるテスト仕様書アプリ
+title: testindmap：先行ステータス依存付きマインドマップ風に書けるテスト仕様書アプリ
 tags:
   - Vibe個人開発
   - VSCode拡張機能
