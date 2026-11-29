@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026004",
+    "fileName": "2026004_datlinx.yml",
+    "title": "datlinx：SQLファイルベースのマインドマップ風のデータリネージドキュメント",
+    "createDate": "2026-11-29",
+    "updateDate": "2026-11-29",
+    "tags": [
+      "Vibe個人開発",
+      "VSCode拡張機能",
+      "SQL",
+      "ドキュメンテーション"
+    ]
+  },
+  {
+    "id": "2026003",
+    "fileName": "2026003_testindmap.yml",
+    "title": "testindmap：先行ステータス依存付きマインドマップ風に描けるテスト仕様書アプリ",
+    "createDate": "2026-11-29",
+    "updateDate": "2026-11-29",
+    "tags": [
+      "Vibe個人開発",
+      "VSCode拡張機能",
+      "ソフトウェアテスト"
+    ]
+  },
+  {
     "id": "2026002",
     "fileName": "2026002_monomd.yml",
     "title": "重複した記号の役割を排除したマークダウンパーサ「MonoMD」を作ってみた",
@@ -7,7 +32,7 @@
     "updateDate": "2026-11-24",
     "tags": [
       "Vibe個人開発",
-      "JavaScript"
+      "JavaScriptライブラリ"
     ]
   },
   {
