@@ -25,7 +25,7 @@ content:
   - headline: monomdご紹介
     body: |
       下記で公開しています。
-      - [monomdのDemo](https://kagenomoheji.github.io/llm_challenge/monomd/workspace/sample.html)
+      - [Demoアプリ](https://kagenomoheji.github.io/llm_challenge/monomd/workspace/sample.html)
       - [Github](https://github.com/KagenoMoheji/llm_challenge/tree/main/monomd)
       - [npm](https://www.npmjs.com/package/monomd?activeTab=readme)
 
