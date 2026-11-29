@@ -1,0 +1,54 @@
+creator: KagenoMoheji
+createDate: 2026-11-29
+updateDate: !!timestamp 2026-11-29
+title: 先行ステータス依存付きマインドマップ風に描けるテスト仕様書アプリ「testindmap」
+tags:
+  - Vibe個人開発
+  - VSCode拡張機能
+  - ソフトウェアテスト
+content:
+  - headline: はじめに
+    body: |
+      今回もVibe個人開発です！
+
+      といっても構想は2年前、物自体は10か月前にできてました。今回はその記事起こしです。
+      <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">試験仕様書のテストケースの関連もマインドマップ式に繋げられるといいよなぁ
+      マインドマップというかロードマップというか</p>&mdash; へのへのもへじ (@KagenoMoheji) <a href="https://x.com/KagenoMoheji/status/1853459188325990534?ref_src=twsrc%5Etfw">November 4, 2024</a></blockquote>
+
+      <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+      <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">いくつか作ってる1つ🤗 https://t.co/gShP4FPvdk</p>&mdash; へのへのもへじ (@KagenoMoheji) <a href="https://x.com/KagenoMoheji/status/2017253629011624215?ref_src=twsrc%5Etfw">January 30, 2026</a></blockquote>
+      <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+      ITエンジニアとしてソフトウェアテストすると、単体テスト/結合テスト/システムテスト/受入テスト/運用テストと多くのステップや「このテストがパスしたから次に進める」前後関係が発生します。  
+      この「次はどのテストに進んで良いか」というステップと前後関係を俯瞰的に確認したり一元管理したりできるアプリ/UIがあると良いよな～と思ったのがきっかけです。
+  - headline: testindmapの紹介
+    body: |
+      下記で公開しています。
+      - [Demoアプリ](https://kagenomoheji.github.io/llm_challenge/testindmap/index.html)
+      - [VSCode拡張機能版](https://github.com/KagenoMoheji/llm_challenge/tree/main/testindmap/vscode-ext/dist)
+        - `vsix`ファイルをダウンロードして、VSCodeのExtensionsタブで`Install from VSIX`
+      - [Github](https://github.com/KagenoMoheji/llm_challenge/tree/main/testindmap)
+      
+      ![【図1】](media/2026003_testindmap.png)
+      ### マインドマップ風にテスト仕様書を書ける
+      図1(適当すぎる中身…)のようにマインドマップの各ノードをテスト仕様書として書いて、前後関係の依存線を引くことができます。
+
+      ### 先行テストの実施ステータスで後続のステータス指定が制限される先行ステータス依存付き
+      図1の右側にある「TC-006」(TC＝TestCase)のステータスを選択するプルダウンで鍵アイコンが見えると思います。  
+      これ、「TC-006」の先行である「TC-002」・「TC-005」のうち「TC-002」がNGになっているので「TC-006」をクローズにはできないよ、てことにしてます。
+
+      ### テスト仕様書をマークダウンで書ける
+      !!過去記事!!(/articles/2026/2)で紹介した自作マークダウンパーサ`monomd`を内蔵しているので、マークダウン記法でテスト仕様書を書くことができます。
+
+      ### エクスポート/インポート機能あり
+      作成したマインドマップ風のテスト仕様書をtsv/jsonでエクスポートし、インポートもできます。  
+      これによって下記の嬉しいことがあると思います。
+      - 他のメンバーと共有できる
+      - tsv/jsonというテキストファイルなのでGithub等でのバージョン管理できる
+      - オフラインでのデータ管理でき、SaaSのようなインターネット(オンライン)依存の稼働/セキュリティを気にしなくて済む
+
+      ### VSCode拡張機能としても使える
+      前述のDemoアプリにアクセスする形でブラウザからも使えますが、`vsix`ファイルを入れることでVSCode拡張機能としてVSCodeでも使えるようにしてみました。
+  - headline: まとめ
+    body: |
+      Vibe個人開発なのでメンテナンスは気分ですが、使ってくれる人がいると嬉しいです！(∩´∀｀)∩
