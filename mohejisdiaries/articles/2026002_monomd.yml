@@ -4,7 +4,7 @@ updateDate: !!timestamp 2026-11-24
 title: 重複した記号の役割を排除したマークダウンパーサ「MonoMD」を作ってみた
 tags:
   - Vibe個人開発
-  - JavaScript
+  - JavaScriptライブラリ
 content:
   - headline: はじめに
     body: |
@@ -25,13 +25,13 @@ content:
   - headline: monomdご紹介
     body: |
       下記で公開しています。
-      - [monomdのDemo](https://kagenomoheji.github.io/llm_challenge/monomd/workspace/sample.html)
+      - [Demoアプリ](https://kagenomoheji.github.io/llm_challenge/monomd/workspace/sample.html)
       - [Github](https://github.com/KagenoMoheji/llm_challenge/tree/main/monomd)
       - [npm](https://www.npmjs.com/package/monomd?activeTab=readme)
 
       自分が作る各種アプリでも使おうとして取り急ぎnpmにも出してますが、しっかりしたパッケージにまだしていないので、ひとまず下記の感じで入れて試してください…。
       ```
-      <script src="https://cdn.jsdelivr.net/npm/monomd@1.0.6/index.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/monomd/index.js"></script>
       ```
 
       前述の各不満に対してどう対応したか、述べていきます。
